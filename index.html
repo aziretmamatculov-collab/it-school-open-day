@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="site-header">
+      <div class="container header-inner">
+       <div class="school-name">КодСтарт IT-Школа</div>
+      <nav aria-label="Основное меню">
+      <ul class="nav-list">
+     <li><a href="#about">О мероприятии</a></li>
+      <li><a href="#program">Программа</a></li>
+       <li><a href="#registration">Регистрация</a></li>
+      </ul>
+      </nav>
+       </div>
+      </header>
+
+     <main>
+       <section id="about" class="hero-section">
+       <div class="container hero-inner">
+     <div class="hero-text">
+         <h1>День открытых дверей IT-школы</h1>
+     <p>
+       Приходите познакомиться с преподавателями, узнать о курсах по веб-разработке и дизайну,
+       поучаствовать в живом разборе задач и выбрать направление для старта в IT.
+     </p>
+           <a href="#registration" class="btn-signup">Записаться</a>
+     </div>
+        <div class="hero-image">
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ_qN6AGO-9BmbTFxQ4JmUe-gcd4iuSTqGJIrFsYyNG-MyHhcjM97BsWNJ&s=10" alt="">
+        </div>
+     </div>
+</section>
+
+       <section id="program" class="program-section">
+        <div class="container">
+       <h2>Программа</h2>
+        <table class="program-table">
+       <thead>
+       <tr>
+       <th>Время</th>
+        <th>Тема</th>
+     <th>Формат</th>
+              </tr>
+            </thead>
+         <tbody>
+        <tr>
+      <td>10:00</td>
+       <td>Знакомство с веб-разработкой</td>
+        <td>Презентация</td>
+         </tr>
+       <tr>
+         <td>10:30</td>
+         <td>Создаём первую HTML-страницу</td>
+       <td>Практика</td>
+            </tr>
+                    <tr>
+             <td>11:15</td>
+              <td>Оформляем страницу с CSS</td>
+               <td>Мастер-класс</td>
+                </tr>
+       </tbody>
+                </table>
+      </div>
+     </section>
+
+             <section id="registration" class="registration-section">
+       <div class="container">
+          <h2>Регистрация</h2>
+                              <form class="registration-form">
+                      <div class="form-group">
+                    <label for="user-name">Имя</label>
+                <input type="text" id="user-name" name="name" required>
+                        </div>
+                                    
+           <div class="form-group">
+<label for="user-email">Электронная почта</label>
+<input type="email" id="user-email" name="email" required>
+                      </div>
+
+       <div class="form-group">
+       <label for="session-select">Занятие</label>
+               <select id="session-select" name="session">
+            <option value="web-intro">Знакомство с веб-разработкой (10:00)</option>
+                   <option value="first-html">Создаём первую HTML-страницу (10:30)</option>
+      <option value="css-styling">Оформляем страницу с CSS (11:15)</option>
+       </select>
+         </div>
+
+           <div class="form-group">
+                 <label for="user-comment">Комментарий</label>
+                       <textarea id="user-comment" name="comment" rows="4"></textarea>
+                   </div>
+
+      <button type="submit" class="btn-submit">Зарегистрироваться</button>
+                   </form>
+            </div>
+                       </section>
+                    </main>
+
+                      <footer class="site-footer">
+                      <div class="container">
+                  <p><strong>КодСтарт IT-Школа</strong></p>
+            <p>Контактный email: <a href=""></a></p>
+                </div>
+                    </footer>
+   </body>
+   </html>
+</body>
+</html>
